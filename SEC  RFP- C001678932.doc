@@ -1,0 +1,2210 @@
+<!-- class: ariba.sourcing.rfxui.PrintRFXEncode -->
+<html>
+<head>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+<style type="text/css">
+* { font-family: 'Arial Unicode MS'; }
+<!--
+table {
+border: 1px solid #666699;
+border-collapse: collapse;
+}
+
+td {
+color: #000000;
+font: normal 12px;
+border: 1px solid #666699;
+word-break: break-all;
+}
+
+th {
+text-align: left;
+border: 1px solid #666699;
+padding-left: 6px;
+padding-right: 6px;
+}
+
+th.fieldLabel {
+color: #000000;
+font: normal 12px;
+border: 1px solid #666699;
+background-color: #e9e9f1;
+}
+
+.sectionHead {
+color: #333366;
+font: bold 12px;
+}
+
+.tableHead {
+background-color: #dddddd;
+}
+
+.tableSubHead {
+color: #000000;
+}
+
+.fieldLabel {
+padding-left: 6px;
+padding-right: 6px;
+}
+
+.fieldValue {
+padding-left: 6px;
+padding-right: 6px;
+}
+
+.titleFieldValue {
+font-weight: bold;
+padding-left: 6px;
+padding-right: 6px;
+}
+.descriptionFieldValue {
+word-break:break-all;
+padding-left: 6px;
+padding-right: 2px;
+}
+-->
+</style>
+</head>
+<body>
+<br/>
+<br/>
+<br/>
+<!-- Introduction Section -->
+<table width="100%" border="0">
+<tr class="tableHead">
+<th>
+<span class="sectionHead">Introduction</span>
+</th>
+</tr>
+<tr>
+<td>
+<p>
+This is a print version of the event. It contains a summary of the event and its contents. The response shown below is the last accepted response. If there is no accepted response, the latest draft response will be shown. Please review this for correctness and mark it up as necessary.
+</p>
+
+<p>
+This file was downloaded at: 
+[Tuesday, September 30, 2025 at 9:27 AM]
+</p>
+
+</td>
+</tr>
+</table>
+
+<p>&nbsp;</p>
+
+<!-- Overview Section -->
+<table width="100%" border="0">
+<tr class="tableHead">
+<th colspan="2">
+<span class="sectionHead">Overview</span>
+</th>
+</tr>
+
+<!-- class: ariba.sourcing.rfxui.PrintRFXGroupEncode -->
+
+
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Owner</td>
+<td width="75%" class="fieldValue">ABDULKARIM ALQAHTANI</td>
+</tr>
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Event Type</td>
+<td width="75%" class="fieldValue">RFP</td>
+</tr>
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Currency</td>
+<td width="75%" class="fieldValue">Saudi Riyal</td>
+</tr>
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Commodity</td>
+<td width="75%" class="fieldValue">Control valves 40141609, Butterfly lug pattern valves 40141619, Spark plugs 26101732</td>
+</tr>
+
+
+
+</table>
+
+<p>&nbsp;</p>
+
+<!-- Team Members Section -->
+
+<!-- Graders Weight Section -->
+
+
+<!-- Timing Rules Section -->
+
+<table width="100%" border="0">
+<tr class="tableHead">
+<th colspan="2">
+<span class="sectionHead">Timing Rules</span>
+</th>
+</tr>
+<!-- class: ariba.sourcing.rfxui.PrintRFXGroupEncode -->
+
+
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Publish time</td>
+<td width="75%" class="fieldValue">9/16/2025 2:31 PM</td>
+</tr>
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Due date</td>
+<td width="75%" class="fieldValue">9/30/2025 11:45 PM</td>
+</tr>
+
+
+<!-- class: ariba.sourcing.rfxui.PrintRFXGroupEncode -->
+
+
+
+
+</table>
+
+<p>&nbsp;</p>
+
+
+<!-- RFX Format Rules -->
+
+
+<!-- Envelope Rules -->
+
+
+<!-- Bidding Rules Section -->
+
+
+<!-- Currency Rules Section -->
+
+<table width="100%" border="0">
+<tr class="tableHead">
+<th colspan="2">
+<span class="sectionHead">Currency Rules</span>
+</th>
+</tr>
+<!-- class: ariba.sourcing.rfxui.PrintRFXGroupEncode -->
+
+
+
+
+
+<tr>
+<td align="left" class="fieldLabel">Allow participants to select bidding currency</td>
+<td width="75%" class="fieldValue">Yes</td>
+</tr>
+
+
+
+
+
+</table>
+
+<p>&nbsp;</p>
+
+
+<!-- Initiator Actions Section -->
+
+
+
+<!-- Market Feedback Section -->
+
+
+<!-- Message Board Section -->
+
+
+<!-- Include Bidder Agreement Rule -->
+
+
+<!-- Invited Participants Section -->
+
+
+<!-- Customized Messages Section -->
+
+
+<!-- Content Section -->
+
+<!-- class: ariba.sourcing.rfxui.PrintRFXContentEncode -->
+
+
+
+
+<table width="100%" border="0">
+<tr class="tableHead">
+<th colspan="3">
+<span class="sectionHead">Content</span>
+</th>
+</tr>
+<tr>
+
+<th align="left" class="fieldLabel">Name</th>
+
+<th align="left" class="fieldLabel">Alternative</th>
+
+<th align="left" class="fieldLabel">Value</th>
+
+</tr>
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">2 Local vendors <strong>MUST </strong>bid in <strong>SAR </strong>only</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480988">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">3 Contact Details</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="descriptionFieldValue">
+Please fill in the details of the person responding to the event
+</td>
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">3.1 Name</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480990">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">3.2 Phone</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480991">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">3.3 Reference Number</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480992">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">4 Header Terms</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">4.1 <font size="2">Are you a Local Vendor?</font> Local Vendor - Vendor who has a valid Saudi Commercial Registration in KSA</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480994">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">4.6 Quotation Validity (minimum 90 days)</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399480999">
+
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">5 Header Text</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+<td align="left" class="fieldValue">
+<a style="color: black; text-decoration: none;" href="#399482200">
+Important points to be considered when participating in the tender:1.Ensure all documents, images, and catalogs for each item areattached clearly and precisely, without including any materials pricesin the attachments.2.Offers must be submitted for each item separately and not on thebasis of the full RFQ unless otherwise stated in the tender.3.SEC reserves the right to award the tender completely or partiallywithout needing vendor’s approval.4.Prices for item / items must be included all the applicable costs,obligations which are borne by the vendor without VAT.5.Any change in the price after bid close will be rejected.6.Quotation must be valid for 90 days from bid due date.7.For local vendor, the delivery of material must be deliver to SaudiElectricity Company warehouse or user location.8.For foreign vendor, the delivery of material must be as perincoterms which is selected in the bid.9.You are responsible for any purchase order awarded to you via theportal or sent to you through email, mobile SMS or not sent.10.If you have any comments against Purchase Order contrary to youroffer in the bid, then please you are most welcome to contact buyerwithin period of seven day’s maximum (7 days). otherwise you will beobligated to purchase order terms and conditions. obligated topurchase order terms and conditions.
+</a>
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">6 Materials Required</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">8 10 901322050 POSITIONER,VALVE,1.4 TO 7...</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="descriptionFieldValue">
+10 901322050 POSITIONER,VALVE,1.4 TO 7 BAR,4 TO 20 MA
+</td>
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#PRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#QUANTITY">
+7 each
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Extended Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#EXTENDEDPRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Storage Location</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000076">
+Saudi Electricity Company 3321-QR01-Qurayyah Power Plant Warehouse
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Name</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERNAME">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Part Number</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERPARTID">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Code</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MaterialCode">
+901322050 10    901322050          POSITIONER,VALVE,1.4 TO 7 BAR,4 TO 20 MA
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Item Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000012">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material PO Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000013">
+;Material PO text:
+POSITIONER,VALVE:
+POSITIONER OPERATION:
+PNEUMATIC;
+SUPPLY RATING:
+1.4 TO 7 BAR;
+INPUT RANGE:
+4 TO 20 MA;
+STROKE:
+SINGLE ACTING LINEAR ACTUATOR;
+STANDARD/SPECIFICATION:
+IEC 61508;
+ADDITIONAL DATA:
+SYSTEM PARENT EQUIPMENT DETAILES:  FOR
+DESAL CONTROL VALVES USED AT QURAYYAH P
+OWER PLANT
+SIEMENS (LM/FM):
+P/N#6DR5110-0NN01-0AA3
+* FOR THIS ITEM YOU ARE REQUIRED TO
+AFFIX SEC SPECIFIED BARCODE/LABEL WITH
+GS1 DATA MATRIX AND HUMAN READABLE
+INFORMATION. SEC WILL NOT ACCEPT
+UNLABELED GOODS. * THE BARCODE/LABEL
+SHOULD INCLUDE GS1 DATA MATRIX BARCODE,
+MATERIAL NO, PURCHASE ORDER NO, VENDOR
+NO, EXPIRY DATE (IF APPLICABLE). * THE
+GS1 DATA MATRIX BARCODE SHOULD BE
+PRINTED ALONG WITH THE MANUFACTURER
+INFORMATION ON THE RIVETED METAL PLATE
+AS APPLICABLE AND THE BARCODE/LABEL
+SHOULD BE AFFIXED ON EACH PACKAGING.
+PLEASE VISIT THE E-BIDDING PORTAL FOR
+MORE SPECIFICS REGARDING THE
+BARCODE/LABEL FORMAT AND TECHNICAL
+ASPECTS OF THE GS1 DATA MATRIX BARCODE.
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Country of Origin</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000086">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Delivery time (in Days)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITAINTEGERIFZ000006">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Total Cost</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#TOTALCOST">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Comment</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#COMMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Attach a supporting file to your response</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#ATTACHMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Production Capacity Per Month</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000083">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Monthly Delivery Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000084">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Product Own Factory</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000085">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Copper Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000087">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Aluminum Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000088">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Steel Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000089">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Zinc Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000090">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000091">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Metal Weight</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000092">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">TrackingNumber</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#RITASHORTSTRINGIFZ000001">
+ZCAP2025
+</a>
+</td>
+
+</tr>
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">9 20 901321772 POSITIONER,VALVE,101.52 L...</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="descriptionFieldValue">
+20 901321772 POSITIONER,VALVE,101.52 LB (7 BARG) MAX
+</td>
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#PRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#QUANTITY">
+4 each
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Extended Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#EXTENDEDPRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Storage Location</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000076">
+Saudi Electricity Company 3321-QR01-Qurayyah Power Plant Warehouse
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Name</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERNAME">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Part Number</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERPARTID">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Code</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MaterialCode">
+901321772 20    901321772          POSITIONER,VALVE,101.52 LB (7 BARG) MAX
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Item Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000012">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material PO Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000013">
+;Material PO text:
+POSITIONER,VALVE:
+POSITIONER OPERATION:
+DIRECT ACTING;
+SUPPLY RATING:
+101.52 LB (7 BARG) MAX;
+INPUT RANGE:
+2.9 TO 14.503 LB (0.2 TO 1 BAR);
+STANDARD/SPECIFICATION:
+IDENTIFICATION CODE: A.87.9572;
+ADDITIONAL DATA:
+DIRECT ACTING, FOR ACTUATOR UNIT AT HIG
+H PRESSURE TURBINE BYPASS VALVE TYPE DZ
+EH, SAMPLE SER NO: 51.397, 51.398, 51.4
+01 AND 51.402; IDENTIFICATION CODE: A.8
+7.9572.
+C.H. ZIKESCH:
+P/N#SA/CL-79/2
+C.H. ZIKESCH:
+DWG#G.2229.000147.1
+STI (FM):
+SA/CL-1-1/2&quot;
+STI (FM):
+DWG#DD17661
+* FOR THIS ITEM YOU ARE REQUIRED TO
+AFFIX SEC SPECIFIED BARCODE/LABEL WITH
+GS1 DATA MATRIX AND HUMAN READABLE
+INFORMATION. SEC WILL NOT ACCEPT
+UNLABELED GOODS. * THE BARCODE/LABEL
+SHOULD INCLUDE GS1 DATA MATRIX BARCODE,
+MATERIAL NO, PURCHASE ORDER NO, VENDOR
+NO, EXPIRY DATE (IF APPLICABLE). * THE
+GS1 DATA MATRIX BARCODE SHOULD BE
+PRINTED ALONG WITH THE MANUFACTURER
+INFORMATION ON THE RIVETED METAL PLATE
+AS APPLICABLE AND THE BARCODE/LABEL
+SHOULD BE AFFIXED ON EACH PACKAGING.
+PLEASE VISIT THE E-BIDDING PORTAL FOR
+MORE SPECIFICS REGARDING THE
+BARCODE/LABEL FORMAT AND TECHNICAL
+ASPECTS OF THE GS1 DATA MATRIX BARCODE.
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Country of Origin</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000086">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Delivery time (in Days)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITAINTEGERIFZ000006">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Total Cost</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#TOTALCOST">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Comment</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#COMMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Attach a supporting file to your response</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#ATTACHMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Production Capacity Per Month</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000083">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Monthly Delivery Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000084">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Product Own Factory</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000085">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Copper Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000087">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Aluminum Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000088">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Steel Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000089">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Zinc Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000090">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000091">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Metal Weight</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000092">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">TrackingNumber</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#RITASHORTSTRINGIFZ000001">
+ZCAP2025
+</a>
+</td>
+
+</tr>
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">10 30 901321412 VALVE,BTRFL,SSTL,8 IN,40 ...</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="descriptionFieldValue">
+30 901321412 VALVE,BTRFL,SSTL,8 IN,40 TO 160 PSI,BLT
+</td>
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#PRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#QUANTITY">
+1 each
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Extended Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#EXTENDEDPRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Storage Location</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000076">
+Saudi Electricity Company 3321-QR01-Qurayyah Power Plant Warehouse
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Name</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERNAME">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Part Number</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERPARTID">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Code</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MaterialCode">
+901321412 30    901321412          VALVE,BTRFL,SSTL,8 IN,40 TO 160 PSI,BLT
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Item Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000012">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material PO Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000013">
+;Material PO text:
+VALVE,BUTTERFLY:
+BODY DESIGN:
+BLEED;
+PROCESS FLUID:
+HOT AIR;
+SIZE:
+8 IN;
+DESIGN RATING:
+40 TO 160 PSI;
+CONNECTION:
+BOLTED;
+TEMPERATURE RATING:
+MINUS 20 TO 210 DEG F;
+OPERATED:
+ACTUATOR;
+BODY MATERIAL:
+SSTL;
+TRIM:
+STL;
+SOFTGOODS:
+PTFE BUNA;
+STANDARD/SPECIFICATION:
+IOS 10631;
+ADDITIONAL DATA:
+SYSTEM PARENT EQUIPMENT DETAILES:  ASSE
+MBLY WITH ACTUATOR USED FOR QCCPP
+GENERAL ELECTRIC (GE) (LM/FM):
+P/N#LA19510A-166
+GENERAL ELECTRIC (GE) (LM/FM):
+P/N#372A1013P003
+MATERIALS REQUIRED SERIAL NUMBER :-
+SUPPLIER IS REQUIRED TO PRINT GS1 DATA
+MATRIX BARCODE ALONG WITH MATERIAL NO.,
+PURCHASE ORDER NO., VENDOR NO. AND
+SERIAL NO. ON SEC STANDARD LABEL (METAL
+PLATE / POLYESTER) , AFFIX IT ON
+MATERIAL AND ON PACKING. PLEASE VISIT
+SEC WEBSITE (E-BIDDING) FOR BARCODE
+TECHNICAL DETAILS.
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Country of Origin</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000086">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Delivery time (in Days)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITAINTEGERIFZ000006">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Total Cost</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#TOTALCOST">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Comment</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#COMMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Attach a supporting file to your response</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#ATTACHMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Production Capacity Per Month</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000083">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Monthly Delivery Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000084">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Product Own Factory</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000085">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Copper Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000087">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Aluminum Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000088">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Steel Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000089">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Zinc Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000090">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000091">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Metal Weight</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000092">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">TrackingNumber</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#RITASHORTSTRINGIFZ000001">
+ZCAP2025
+</a>
+</td>
+
+</tr>
+
+
+<tr>
+
+
+<td style="width:40%;word-break:break-all;" align="left" class="titleFieldValue">11 40 901015104 PLUG,SPARK, IGNITION, COM...</td>
+
+
+<td width="20%" align="left" class="fieldValue">
+
+</td>
+
+
+
+
+<td>&nbsp;</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="descriptionFieldValue">
+40 901015104 PLUG,SPARK, IGNITION, COMBUSTION CHAMBER
+</td>
+
+<td>&nbsp;</td>
+
+</tr>
+
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#PRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#QUANTITY">
+8 each
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Extended Price</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#EXTENDEDPRICE">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Storage Location</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000076">
+Saudi Electricity Company 3321-QR01-Qurayyah Power Plant Warehouse
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Name</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERNAME">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Manufacturer Part Number</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MANUFACTURERPARTID">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Code</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#MaterialCode">
+901015104 40    901015104          PLUG,SPARK, IGNITION, COMBUSTION CHAMBER
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Item Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000012">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material PO Text</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASTRINGIFZ000013">
+;Material PO text:
+PLUG,BULK NOUN:
+PARENT EQUIPMENT/FUNCTION:
+SPARK, IGNITION, COMBUSTION CHAMBER, GA
+S TURBINE;
+SIZE:
+25.4 MM;
+STANDARD/SPECIFICATION:
+ASTM A105;
+ADDITIONAL DATA:
+COMBUSTION CHAMBER , SPARK PLUG SPRING
+POSITION, GE,GT,7FA FRAME, QCCPP, INSTA
+LLED IN QURRAYAH COMBINED CYCLE POWER P
+LANT;FOR GE,GT,7FA FRAME INSTALLED IN R
+IYADH POWER PLANT-8.  DESIGNATION: VC51
+426 SER-03047  HEX SIZE: 25.4 MM
+GENERAL ELECTRIC (GE) (LM/FM):
+P/N#188D9489G005
+POWMAT LTD:
+P/N#188D9489G005C
+WORLD WIDE GAS TURBINE PRODUCTS INC:
+P/N#188D9489G005
+* FOR THIS ITEM YOU ARE REQUIRED TO
+AFFIX SEC SPECIFIED BARCODE/LABEL WITH
+GS1 DATA MATRIX AND HUMAN READABLE
+INFORMATION. SEC WILL NOT ACCEPT
+UNLABELED GOODS. * THE BARCODE/LABEL
+SHOULD INCLUDE GS1 DATA MATRIX BARCODE,
+MATERIAL NO, PURCHASE ORDER NO, VENDOR
+NO, EXPIRY DATE (IF APPLICABLE). * THE
+GS1 DATA MATRIX BARCODE SHOULD BE
+PRINTED ALONG WITH THE MANUFACTURER
+INFORMATION ON THE RIVETED METAL PLATE
+AS APPLICABLE AND THE BARCODE/LABEL
+SHOULD BE AFFIXED ON EACH PACKAGING.
+PLEASE VISIT THE E-BIDDING PORTAL FOR
+MORE SPECIFICS REGARDING THE
+BARCODE/LABEL FORMAT AND TECHNICAL
+ASPECTS OF THE GS1 DATA MATRIX BARCODE.
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Country of Origin</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000086">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Delivery time (in Days)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITAINTEGERIFZ000006">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Total Cost</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#TOTALCOST">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Comment</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#COMMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Attach a supporting file to your response</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#ATTACHMENT">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Production Capacity Per Month</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000083">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Monthly Delivery Quantity</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000084">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Product Own Factory</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000085">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Copper Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000087">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Aluminum Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000088">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Steel Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000089">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Zinc Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000090">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Material Factor (%)</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000091">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">Metal Weight</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#GITASHORTSTRINGIFZ000092">
+
+</a>
+</td>
+
+</tr>
+
+<tr>
+<td style="width:40%" align="left" class="fieldValue">TrackingNumber</td>
+
+<td>&nbsp;</td>
+
+
+
+<td width="20%" align="left" class="descriptionFieldValue">
+<a style="color: black; text-decoration: none;" href="#RITASHORTSTRINGIFZ000001">
+ZCAP2025
+</a>
+</td>
+
+</tr>
+
+
+</table>
+
+<p>&nbsp;</p>
+
+
+<!-- Scoring Section -->
+
+</body>
+</html>
