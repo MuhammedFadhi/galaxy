@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFP Table Extractor | Premium Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <main class="container">
+        <header>
+            <h1 class="glass-text">RFP <span>Wizard</span></h1>
+            <p class="subtitle">Extract items and manage vendors in 5 steps.</p>
+        </header>
+
+        <!-- Stepper -->
+        <div class="stepper">
+            <div class="step active" id="step-id-1">
+                <span class="step-num">1</span>
+                <span class="step-label">Upload</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step" id="step-id-2">
+                <span class="step-num">2</span>
+                <span class="step-label">Refine</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step" id="step-id-3">
+                <span class="step-num">3</span>
+                <span class="step-label">Vendors</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step" id="step-id-4">
+                <span class="step-num">4</span>
+                <span class="step-label">Preview</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step" id="step-id-5">
+                <span class="step-num">5</span>
+                <span class="step-label">Sent</span>
+            </div>
+        </div>
+
+        <!-- Step 1: Upload -->
+        <section id="step-1-section" class="wizard-step">
+            <div class="glass-card">
+                <div id="drop-zone" class="drop-zone">
+                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    <div class="drop-text">
+                        <h3>Upload your RFP file</h3>
+                        <p>(.doc / .html format)</p>
+                    </div>
+                    <input type="file" id="file-input" hidden accept=".doc,.html">
+                </div>
+                <div id="loading" class="loading-overlay hidden">
+                    <div class="spinner"></div>
+                    <p>Extracting data from RFP...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Refine Items -->
+        <section id="step-2-section" class="wizard-step hidden">
+            <div class="table-header">
+                <h2>Review Extracted Items</h2>
+                <div class="actions">
+                    <button id="add-row-btn" class="btn btn-secondary">
+                        <i class="fa-solid fa-plus"></i> Add Item
+                    </button>
+                    <button id="goto-step-3" class="btn btn-primary">
+                        Next: Add Vendors <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="table-container">
+                <table id="rfp-table">
+                    <thead>
+                        <tr>
+                            <th width="80px">S. No</th>
+                            <th>Item Description</th>
+                            <th width="150px">Quantity</th>
+                            <th width="80px">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <!-- Rows injected here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Step 3: Add Vendors -->
+        <section id="step-3-section" class="wizard-step hidden">
+            <div class="step-layout">
+                <div class="vendor-manager">
+                    <h3>Available Vendors</h3>
+                    <div class="vendor-input-group column">
+                        <input type="text" id="vendor-name-input" placeholder="Enter Vendor Name">
+                        <input type="email" id="vendor-email-input" placeholder="Enter Mail ID">
+                        <button id="add-vendor-btn" class="btn btn-primary w-full mt-2">Add Vendor</button>
+                    </div>
+                    <ul id="vendor-list-ul" class="vendor-list"></ul>
+                </div>
+                
+                <div class="vendor-assignment">
+                    <div class="table-header">
+                        <h2>Assign Vendors to Items</h2>
+                        <div class="actions">
+                            <button id="back-to-step-2" class="btn btn-secondary">
+                                <i class="fa-solid fa-arrow-left"></i> Back
+                            </button>
+                            <button id="goto-step-4" class="btn btn-primary">
+                                Next: Preview Email <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table id="final-table">
+                            <thead>
+                                <tr>
+                                    <th width="60px">#</th>
+                                    <th>Item</th>
+                                    <th width="200px">Assigned Vendors</th>
+                                </tr>
+                            </thead>
+                            <tbody id="final-table-body">
+                                <!-- Re-render with vendor checkboxes -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 4: Email Preview -->
+        <section id="step-4-section" class="wizard-step hidden">
+            <div class="table-header">
+                <h2>Email Preview</h2>
+                <div class="actions">
+                    <div class="vendor-selector-group">
+                        <label for="vendor-preview-select">Vendor:</label>
+                        <select id="vendor-preview-select" class="select-css"></select>
+                    </div>
+                    <button id="back-to-step-3" class="btn btn-secondary">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+                    <button id="send-mail-btn" class="btn btn-primary btn-pulse">
+                        <i class="fa-solid fa-paper-plane"></i> Send Mail to Selected Vendor
+                    </button>
+                    <button id="goto-step-5" class="btn btn-secondary">
+                        View Sent Summary <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="email-preview-container">
+                <div class="email-card">
+                    <div class="email-to-field">To: <span id="preview-vendor-email" style="font-weight: 500; color: var(--primary);"></span></div>
+                    <div id="email-body" class="email-body">
+                        <p>Greetings!</p>
+                        <p>Hope you are doing well.</p>
+                        <p>We at GALAXY are a Supply and Service Company based in Al Khobar, Kingdom of Saudi Arabia in the Power Generation, Oil & Gas, Industrial, Commercial & Marine sector.</p>
+                        <p>Presently, for our local project we are looking for below requirement. Kindly quote us your best price at the earliest on or before <span id="current-date-span" style="font-weight: 600;">30-01-2025</span>.</p>
+                        
+                        <div class="email-table-container">
+                            <table id="preview-items-table" class="industrial-table">
+                                <thead>
+                                    <tr>
+                                        <th width="80px">S. No</th>
+                                        <th>Item Description</th>
+                                        <th width="150px">Quantity</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="preview-table-body">
+                                    <!-- Filtered items injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 5: Sent Status Summary -->
+        <section id="step-5-section" class="wizard-step hidden">
+            <div class="table-header">
+                <h2>Completion Summary</h2>
+                <div class="actions">
+                    <button id="back-to-step-4" class="btn btn-secondary">
+                        <i class="fa-solid fa-arrow-left"></i> Back to Preview
+                    </button>
+                    <button id="export-btn-step-5" class="btn btn-primary">
+                        <i class="fa-solid fa-file-export"></i> Download Final Report
+                    </button>
+                </div>
+            </div>
+            
+            <div class="glass-card">
+                <div class="table-container">
+                    <table id="sent-status-table">
+                        <thead>
+                            <tr>
+                                <th>Vendor Name</th>
+                                <th>Mail ID</th>
+                                <th>Items Assigned</th>
+                                <th>Sent Status</th>
+                                <th>Timestamp</th>
+                            </tr>
+                        </thead>
+                        <tbody id="sent-status-body">
+                            <!-- Rows mapping sentVendors state -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
