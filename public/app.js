@@ -66,17 +66,40 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- NAVIGATION ---
     function goToStep(step) {
-        currentStep = step;
-        document.querySelectorAll('.wizard-step').forEach(s => s.classList.add('hidden'));
-        document.getElementById(`step-${step}-section`).classList.remove('hidden');
-        document.querySelectorAll('.step').forEach((s, idx) => {
-            if (idx + 1 <= step) s.classList.add('active');
-            else s.classList.remove('active');
-        });
+        const prevSection = document.querySelector('.wizard-step:not(.hidden)');
+        const nextSection = document.getElementById(`step-${step}-section`);
+        
+        if (prevSection && prevSection !== nextSection) {
+            prevSection.style.opacity = '0';
+            prevSection.style.transform = 'translateY(-10px)';
+            
+            setTimeout(() => {
+                prevSection.classList.add('hidden');
+                prevSection.style.opacity = '';
+                prevSection.style.transform = '';
+                
+                showNext();
+            }, 300);
+        } else {
+            showNext();
+        }
 
-        if (step === 3) renderFinalAssignmentTable();
-        if (step === 4) initEmailPreview();
-        if (step === 5) renderSentSummary();
+        function showNext() {
+            currentStep = step;
+            nextSection.classList.remove('hidden');
+            
+            // Stepper update
+            document.querySelectorAll('.step').forEach((s, idx) => {
+                if (idx + 1 <= step) s.classList.add('active');
+                else s.classList.remove('active');
+            });
+
+            if (step === 3) renderFinalAssignmentTable();
+            if (step === 4) initEmailPreview();
+            if (step === 5) renderSentSummary();
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
     }
 
     gotoStep3Btn.addEventListener('click', () => goToStep(3));
@@ -255,15 +278,136 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- EXPORT ---
-    exportBtn5.addEventListener('click', () => {
-        const report = {
-            metadata: { title: "RFP Final Report", date: new Date().toLocaleDateString() },
-            vendors: vendors.map(v => ({...v, ...sentVendors[v.name]})),
-            items: tableData
+    // --- EXPORT PDF ---
+    exportBtn5.addEventListener('click', async () => {
+        if (typeof html2pdf === 'undefined') {
+            alert('PDF library not loaded. Please check your internet connection and try again.');
+            return;
+        }
+
+        const dateStr = new Date().toLocaleDateString('en-GB');
+        const year = new Date().getFullYear();
+        
+        // Construct a complete HTML document as a string
+        const htmlContent = `
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <style>
+                    body { font-family: Arial, sans-serif; padding: 40px; color: #1e293b; background: white; }
+                    .header { border-bottom: 3px solid #0f172a; padding-bottom: 20px; margin-bottom: 30px; display: block; overflow: auto; }
+                    .header-left { float: left; width: 60%; }
+                    .header-right { float: right; width: 35%; text-align: right; color: #64748b; font-size: 14px; }
+                    h1 { font-size: 32px; color: #0f172a; margin: 0; }
+                    h1 span { color: #4f46e5; }
+                    h2 { font-size: 18px; color: #ffffff; background: #1e293b; padding: 10px 15px; border-radius: 4px; text-transform: uppercase; margin-top: 30px; }
+                    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+                    th { background: #f1f5f9; color: #0f172a; text-align: left; font-weight: 700; padding: 12px; border-bottom: 2px solid #94a3b8; font-size: 12px; }
+                    td { padding: 12px; border-bottom: 1px solid #e2e8f0; font-size: 14px; vertical-align: top; }
+                    .status-sent { background: #dcfce7; color: #166534; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; }
+                    .status-pending { background: #fee2e2; color: #991b1b; padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; }
+                    .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #e2e8f0; color: #94a3b8; font-size: 11px; overflow: auto; }
+                    .material-desc { font-family: 'Courier New', monospace; font-size: 12px; white-space: pre-wrap; color: #334155; }
+                </style>
+            </head>
+            <body>
+                <div class="header">
+                    <div class="header-left">
+                        <h1>RFP <span>Wizard</span></h1>
+                        <div style="font-weight: bold; margin-top: 10px; color: #1e293b;">FINAL QUOTATION REPORT</div>
+                    </div>
+                    <div class="header-right">
+                        <div style="font-weight: bold; color: #4f46e5; font-size: 18px;">GALAXY</div>
+                        <div>Supply & Service Co.</div>
+                        <div style="margin-top: 8px;">Date: ${dateStr}</div>
+                        <div>Ref: GXY-RFP-${year}-${Math.floor(Math.random() * 900) + 100}</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>1. Vendor Communication Summary</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Vendor Name</th>
+                                <th>Mail ID</th>
+                                <th style="text-align: center;">Status</th>
+                                <th style="text-align: right;">Sent Time</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${vendors.length > 0 ? vendors.map(v => `
+                                <tr>
+                                    <td style="font-weight: bold;">${v.name}</td>
+                                    <td>${v.email}</td>
+                                    <td style="text-align: center;">
+                                        <span class="${sentVendors[v.name] ? 'status-sent' : 'status-pending'}">
+                                            ${sentVendors[v.name] ? 'SENT' : 'PENDING'}
+                                        </span>
+                                    </td>
+                                    <td style="text-align: right; color: #64748b;">${sentVendors[v.name] ? sentVendors[v.name].timestamp : '-'}</td>
+                                </tr>
+                            `).join('') : '<tr><td colspan="4" style="text-align: center;">No vendors added</td></tr>'}
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <h2>2. Detailed Material Requirements</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 40px; text-align: center;">S#</th>
+                                <th>Description</th>
+                                <th style="width: 60px; text-align: center;">Qty</th>
+                                <th style="width: 150px;">Assigned To</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            ${tableData.map(item => `
+                                <tr>
+                                    <td style="text-align: center; color: #64748b;">${item.sNo}</td>
+                                    <td class="material-desc">${item.description}</td>
+                                    <td style="text-align: center; font-weight: bold;">${item.quantity}</td>
+                                    <td>${item.assignedVendors.length > 0 ? item.assignedVendors.join(', ') : 'None'}</td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="footer">
+                    <div style="float: left;">Confidential Business Document - Galaxy Supply & Service</div>
+                    <div style="float: right;">Generated on ${dateStr} | Page 1 of 1</div>
+                </div>
+            </body>
+            </html>
+        `;
+
+        const opt = {
+            margin:       10,
+            filename:     `RFP_Final_Report_${dateStr.replace(/\//g, '-')}.pdf`,
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true, backgroundColor: '#ffffff', logging: false },
+            jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
         };
-        const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(report, null, 2));
-        const a = document.createElement('a');
-        a.href = dataStr; a.download = `Final_Report.json`; a.click();
+
+        try {
+            exportBtn5.disabled = true;
+            exportBtn5.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Generating PDF...';
+            
+            // Pass the HTML string directly to html2pdf
+            await html2pdf().from(htmlContent).set(opt).save();
+            
+            exportBtn5.innerHTML = '<i class="fa-solid fa-check"></i> Report Downloaded';
+        } catch (err) {
+            console.error('PDF Generation Error:', err);
+            alert('Failed to generate PDF. You can try printing the page (Ctrl+P) as a workspace alternative.');
+        } finally {
+            exportBtn5.disabled = false;
+            setTimeout(() => {
+                exportBtn5.innerHTML = '<i class="fa-solid fa-file-export"></i> Download Final Report';
+            }, 3000);
+        }
     });
 });

@@ -5,17 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RFP Table Extractor | Premium Tool</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <div class="background-glow"></div>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <header class="main-header">
+        <div class="header-content">
+            <div class="header-left">
+                <img src="effedo_logo.png" alt="Effedo Logo" class="header-logo">
+            </div>
+            <div class="header-right">
+                <h1 class="smart-rfp">Smart <span>RFP</span></h1>
+            </div>
+        </div>
+    </header>
     
     <main class="container">
-        <header>
-            <h1 class="glass-text">RFP <span>Wizard</span></h1>
-            <p class="subtitle">Extract items and manage vendors in 5 steps.</p>
-        </header>
 
         <!-- Stepper -->
         <div class="stepper">
@@ -220,6 +230,8 @@
         </section>
     </main>
 
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
